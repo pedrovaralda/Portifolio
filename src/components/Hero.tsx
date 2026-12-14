@@ -6,6 +6,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { CopyEmailButton } from "./CopyEmailButton";
 import { ScrambleText } from "./ScrambleText";
 import { ScrollReveal } from "./ScrollReveal";
+import { StatusTypewriter } from "./StatusTypewriter";
 
 function renderBioWithLinks(text: string) {
   const parts = text.split(/(@GrupoRiHappy)/g);
@@ -42,7 +43,7 @@ export function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
-          <ScrambleText>{personal.availability.status}</ScrambleText>
+          <StatusTypewriter phrases={personal.availability.statuses} />
         </div>
 
         <div className="hidden sm:flex items-center gap-1.5 text-xs font-mono text-zinc-500">

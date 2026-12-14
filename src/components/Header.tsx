@@ -51,17 +51,6 @@ export function Header() {
               <ScrambleText>{personal.roleTitle}</ScrambleText>
             </span>
           </div>
-          {personal.availability.isOpen && (
-            <span className="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono font-medium bg-emerald-950/40 border border-emerald-800/40 text-emerald-400">
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
-              </span>
-              <span>
-                <ScrambleText>{nav.availableBadge}</ScrambleText>
-              </span>
-            </span>
-          )}
         </Link>
 
         {/* Desktop Navigation */}

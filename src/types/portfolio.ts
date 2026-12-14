@@ -54,6 +54,7 @@ export interface PortfolioData {
     timeZone: string;
     availability: {
       status: string;
+      statuses: string[];
       isOpen: boolean;
     };
     email: string;
