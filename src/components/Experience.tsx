@@ -62,29 +62,33 @@ export function Experience() {
             </div>
 
             {/* Bullet points with quantifiable achievements */}
-            <ul className="mt-4 space-y-2.5 text-sm text-zinc-400">
-              {item.description.map((bullet, idx) => (
-                <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
-                  <span className="text-zinc-600 mt-1 select-none font-mono text-xs">▸</span>
-                  <ScrambleText>{bullet}</ScrambleText>
-                </li>
-              ))}
-            </ul>
+            {item.description.length > 0 && (
+              <ul className="mt-4 space-y-2.5 text-sm text-zinc-400">
+                {item.description.map((bullet, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
+                    <span className="text-zinc-600 mt-1 select-none font-mono text-xs">▸</span>
+                    <ScrambleText>{bullet}</ScrambleText>
+                  </li>
+                ))}
+              </ul>
+            )}
 
             {/* Key Technologies used */}
-            <div className="mt-4 flex flex-wrap items-center gap-1.5">
-              <span className="text-[11px] font-mono text-zinc-500 mr-1">
-                {experienceSection.stackLabel}
-              </span>
-              {item.technologies.map((tech) => (
-                <span
-                  key={tech}
-                  className="keyword-badge text-[11px] font-mono px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-400 transition-all duration-150 hover-invert cursor-default select-none"
-                >
-                  {tech}
+            {item.technologies.length > 0 && (
+              <div className="mt-4 flex flex-wrap items-center gap-1.5">
+                <span className="text-[11px] font-mono text-zinc-500 mr-1">
+                  {experienceSection.stackLabel}
                 </span>
-              ))}
-            </div>
+                {item.technologies.map((tech) => (
+                  <span
+                    key={tech}
+                    className="keyword-badge text-[11px] font-mono px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-400 transition-all duration-150 hover-invert cursor-default select-none"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            )}
           </ScrollReveal>
         ))}
       </div>

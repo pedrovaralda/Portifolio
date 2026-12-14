@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Sparkles, FolderGit2 } from "lucide-react";
+import { FolderGit2 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { ScrambleText } from "./ScrambleText";
 import { ScrollReveal } from "./ScrollReveal";
@@ -35,18 +35,11 @@ export function FeaturedProjects() {
           <ScrollReveal key={project.id} delay={index * 80}>
             <article className="group relative flex flex-col justify-between h-full p-6 sm:p-7 rounded-xl border border-zinc-850 bg-zinc-900/40 hover:bg-zinc-900/80 hover:border-zinc-700 transition-all duration-200">
               <div>
-                {/* Category and Featured Pill */}
+                {/* Category Pill */}
                 <div className="flex items-center justify-between gap-2 mb-3">
                   <span className="keyword-badge text-[11px] font-mono uppercase tracking-wider text-zinc-400 px-2 py-0.5 rounded bg-zinc-800/80 border border-zinc-750 transition-all duration-150 hover-invert cursor-default">
                     <ScrambleText>{project.category}</ScrambleText>
                   </span>
-
-                  {project.featured && (
-                    <span className="inline-flex items-center gap-1 text-[11px] font-mono text-amber-400/90">
-                      <Sparkles className="w-3 h-3" />
-                      <ScrambleText>{projectsSection.featuredBadge}</ScrambleText>
-                    </span>
-                  )}
                 </div>
 
                 {/* Title & Tagline */}

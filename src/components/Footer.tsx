@@ -18,7 +18,7 @@ export function Footer() {
         <div className="flex items-center gap-2">
           <Terminal className="w-3.5 h-3.5 text-zinc-600" />
           <span>
-            © {currentYear} {personal.name}. <ScrambleText>{footer.builtWith}</ScrambleText>
+            © {currentYear} {personal.name}.
           </span>
         </div>
 

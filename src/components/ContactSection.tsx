@@ -3,7 +3,6 @@
 import React from "react";
 import { Mail, Github, Linkedin, ArrowUpRight, Clock } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import { CopyEmailButton } from "./CopyEmailButton";
 import { ScrambleText } from "./ScrambleText";
 import { ScrollReveal } from "./ScrollReveal";
 
@@ -47,13 +46,6 @@ export function ContactSection() {
                 <ScrambleText>{contactSection.sendEmail}</ScrambleText>
               </span>
             </a>
-
-            <CopyEmailButton
-              email={personal.email}
-              variant="pill"
-              label={contactSection.copyPill}
-              copiedLabel={contactSection.copied}
-            />
 
             <a
               href={socials.linkedin}
